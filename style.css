@@ -154,3 +154,101 @@ h5 {
     gap: 5rem;
     background-color: #FCC6BB;
 }
+
+
+.text-sit span {
+    color: #e64c09;
+}
+.circle-list {
+    counter-reset: circle-list;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+}
+.circle-list li {
+    counter-increment: circle-list;
+    margin-bottom: 15px;
+    padding-left: 45px;
+    position: relative;
+    font-size: 16px;
+}
+.circle-list li::before {
+    content: counter(circle-list);
+    position: absolute;
+    left: 0;
+    top: 50;
+    width: 30px;
+    height: 30px;
+    transform: translateY(-50%);
+    background-color: #e64c09;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+.func {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex: wrap;
+    padding: 80px 60px;
+    gap: 5rem;
+}
+.text-agent span {
+    color: #e64c09;
+}
+.text-client {
+    text-align: center;
+}
+.text-client h6 {
+    font-weight: bold;
+}
+.text-client h6 span {
+    color: #e64c09;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 80px 6opx;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+.card {
+    width: 250px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+
+    transition: all 0.3s ease;
+
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.contact {
+    background-color: #e64c09;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex: wrap;
+    gap: 5rem;
+    margin-top: 5%;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 25px;
+    background-color: #FCC6BB;
+}
